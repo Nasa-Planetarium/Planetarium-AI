@@ -10,6 +10,8 @@ with validated outlooks of burning activity from tomorrow to 12 months ahead.**
 
 Team Planetarium · NASA Space Apps Challenge 2026 (Seoul) · Challenge: *Harmonization of MODIS and VIIRS Hot Spots*
 
+🏆 **Data Excellence Recognition** at NASA Space Apps Challenge Seoul 2026 (Nov 14–15, 2026), for *FireBridge & FireOutlook: One Ruler for 26 Years of Satellite Fire Detections*.
+
 The data is a single 2000-11 – 2026-11 series of **fire detections and burning activity** for 5,051 regions and every 0.1° cell on Earth.
 It is built for **wildfire & emergency responders, land managers and scientists** who need to compare this season with the past
 without being fooled by a change of satellite. This README covers the dataset, the models and the algorithms; the service is at the
